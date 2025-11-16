@@ -1,0 +1,17 @@
+node_modules/
+dist/
+data/
+
+.env
+
+vectorstore.json
+
+.DS_Store
+
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+*.tsbuildinfo
